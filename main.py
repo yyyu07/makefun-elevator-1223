@@ -1,1 +1,1 @@
-print("I'm not stuck between 3 and 4 - I'm hiding from Mrs. Chen on 6, who carries open soup bowls and calls every splash 'your fault for moving.'")
+print("I'm not stuck between floors — I'm giving Kevin in the corner time to unsend the 'almost there' text he sent from the parking garage twenty minutes ago.")
